@@ -1,0 +1,9 @@
+Prediction: Maybe 10 Predictions per class
+
+Why: Pretrained models are already proficient at reading and understanding basic images
+
+Two-Likeley Confusing Pairs: Annual vs Permanent Crop and Residential vs Inudstrial patterns
+
+Split: 70% Train / 15% Validation / 15% Test, 42 SEED
+
+Metric: Macro-F1
