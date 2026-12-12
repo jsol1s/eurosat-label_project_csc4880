@@ -1,0 +1,9 @@
+Pretrained ResNet-50 features achieved a Macro-F1 of 0.780 with only
+10 labels per class, while the CNN trained from scratch achieved 0.899
+with all labels. 
+
+Fine-tuning did improve performance over frozen
+embeddings by 0.020. This suggests pretrained visual knowledge is most
+useful when labeled satellite images are limited.
+
+1. fine-tuned Macro-F1 − frozen Macro-F1 = improvement
